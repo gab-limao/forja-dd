@@ -43,11 +43,4 @@ python -m PyInstaller --onefile --windowed --icon forja.ico --add-data "forja.ic
 
 Distribua somente Forja.exe, Instalar.cmd, Manual.txt e Notices.txt juntos. Confira os avisos de dependências ao mudar o runtime.
 
-## ✨ Créditos
-
-- Idealização, direção e testes de jogo — responsável pelo projeto Forja, com identidade preservada.
-- Assistência de programação, tradução, revisão e documentação — OpenAI Codex.
-- Arte original do projeto — geração de imagens da OpenAI.
-- Python, Tcl/Tk e PyInstaller — [avisos de terceiros](Notices.txt).
-
 [Histórico](CHANGELOG.md) · [Manual](Manual.txt)
