@@ -6,7 +6,7 @@ import sys
 
 def main():
     root=tk.Tk()
-    root.title("Forja 1.0.0-beta.1")
+    root.title("Forja 1.0.0-beta.2")
     root.iconbitmap(str(Path(__file__).with_name("forja.ico")))
     root.configure(bg="#102033")
     tk.Label(root,text="FORJA   /   OFFLINE",font=("Segoe UI",18,"bold"),bg="#102033",fg="#69e5bf").pack(pady=14)

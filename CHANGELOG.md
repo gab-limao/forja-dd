@@ -1,3 +1,6 @@
+# 1.0.0-beta.2
+Reconhece heróis no nível 0 sem alterar o nível automaticamente.
+
 # 1.0.0-beta.1
 Primeira distribuição beta preparada para Windows x64.
 

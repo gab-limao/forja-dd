@@ -84,7 +84,7 @@ def active_hero(h,controller):
  hero_addr=number(b,2420)
  if not hero_addr:return 0
  data=read(h,hero_addr,1328)
- return hero_addr if number(data)==(0xf22a68 if legacy else 0xf7d608) and 1<=number(data,1324)<=100 else 0
+ return hero_addr if number(data)==(0xf22a68 if legacy else 0xf7d608) and 0<=number(data,1324)<=100 else 0
 class Finder:
  def __init__(self):
   self.last=0
@@ -211,7 +211,7 @@ def character(h,p,ids):
  a=active_hero(h,p)
  if not a:return None
  b=read(h,a,1536)
- if number(b)!=(0xf22a68 if legacy else 0xf7d608) or not 1<=number(b,1324)<=100:return None
+ if number(b)!=(0xf22a68 if legacy else 0xf7d608) or not 0<=number(b,1324)<=100:return None
  n=number(b,1384)
  if not 2<=n<=64:return None
  name=tr('Herói')
@@ -381,7 +381,7 @@ class Stars:
 class Window:
  def __init__(self,w,h):
   self.w=w;self.h=h;self.ids={} if legacy else catalog();self.old=False;self.undo={};self.p=0
-  w.title('Forja 1.0 beta • '+('10.8.0' if legacy else '10.10.1')+' | Offline');w.configure(bg=BG);w.attributes('-topmost',True);w.geometry('+22+85')
+  w.title('Forja 1.0 beta 2 • '+('10.8.0' if legacy else '10.10.1')+' | Offline');w.configure(bg=BG);w.attributes('-topmost',True);w.geometry('+22+85')
   w.option_add('*Font','{Segoe UI} 10')
   self.title=tk.Label(w,text=tr('Abra a ficha do equipamento'),bg=BG,fg=GREEN,font=('Segoe UI',14,'bold'),wraplength=380)
   self.title.pack(pady=(12,2))
@@ -581,7 +581,7 @@ def unique():
  if err==183:
   u=c.windll.user32
   for _ in range(30):
-   hwnd=u.FindWindowW(None,'Forja 1.0 beta • 10.10.1 | Offline') or u.FindWindowW(None,'Forja 1.0 beta • 10.8.0 | Offline')
+   hwnd=u.FindWindowW(None,'Forja 1.0 beta 2 • 10.10.1 | Offline') or u.FindWindowW(None,'Forja 1.0 beta 2 • 10.8.0 | Offline')
    if hwnd:
     u.ShowWindow(hwnd,9)
     u.SetWindowPos(hwnd,-1,0,0,0,0,3)
