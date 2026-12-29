@@ -2,14 +2,14 @@
 
 # ⚒️ Forja • Dungeon Defenders 1
 
-**1.0.0-beta.1** · Windows x64 · Offline · Português / English / Español / Français
+**1.0.0-beta.2** · Windows x64 · Offline · Português / English / Español / Français
 
 Edit local hero, tower and equipment stats from a small desktop panel. Back up your save first. Choose the Windows ZIP under **Releases → Assets**, extract it and open **Forja.exe**. Python is bundled. See the [multilingual manual](Manual.txt).
 
 ## 🎮 Como começar
 
 1. Faça uma cópia do seu save com o jogo fechado.
-2. Em **Releases → Assets**, baixe **Forja-1.0.0-beta.1-Windows-x64.zip**. O ZIP automático “Source code” contém apenas o projeto.
+2. Em **Releases → Assets**, baixe **Forja-1.0.0-beta.2-Windows-x64.zip**. O ZIP automático “Source code” contém apenas o projeto.
 3. Extraia tudo e abra **Forja.exe**. O instalador opcional **Instalar.cmd** cria um atalho no Iniciar.
 4. Escolha o idioma e o perfil. Para usar o painel, entre na taverna em **Local** e selecione o executável Win32 do jogo. Para exportar uma cópia, feche o jogo.
 
