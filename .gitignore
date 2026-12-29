@@ -1,0 +1,13 @@
+*
+!/.gitignore
+!/Forja.py
+!/editor.py
+!/idiomas.py
+!/copia.py
+!/README.md
+!/CHANGELOG.md
+!/banner.png
+!/forja.ico
+!/Instalar.cmd
+!/Notices.txt
+!/Manual.txt

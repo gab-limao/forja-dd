@@ -1,0 +1,76 @@
+﻿FORJA    /    1.0.0-beta.1     •     DUNGEON DEFENDERS 1
+PT-BR  |  EN  |  ES  |  FR                     OFFLINE ONLY
+
+01   ANTES DE COMEÇAR
+Windows 10/11 x64. O painel ao vivo requer o jogo Win32 (32 bits),
+uma compilação reconhecida e um personagem local já salvo.
+O ZIP inclui Python. Não requer instalação de Python, internet ou serviço.
+Não use em Open, Ranked ou qualquer partida em rede. Não leve heróis
+modificados para o online. Ferramenta independente e sem garantia.
+Use por sua conta e risco. Os autores não assumem responsabilidade por
+perda de progresso ou danos. Feche o jogo e guarde uma cópia separada de
+Binaries\Win32\DunDefHeroes.dun antes de começar. Sem esse arquivo, crie
+um herói no modo Local, saia normalmente e confira a pasta.
+
+02   INSTALAÇÃO
+Extraia o ZIP inteiro. Para uso portátil, abra Forja.exe.
+Para instalar, execute Instalar.cmd sem privilégios de administrador.
+Procure Forja DD Offline no Iniciar. Feche o programa antes de atualizar.
+O instalador substitui só os arquivos da Forja na pasta de instalação.
+A versão beta não tem assinatura digital. Confira a origem e o SHA-256.
+Não desative o antivírus. Se houver bloqueio, interrompa a instalação.
+
+03   PAINEL AO VIVO
+Abra o jogo Win32, entre sozinho em Local e vá à taverna. Abra a Forja,
+escolha idioma e versão, aceite o aviso e selecione DunDefGame.exe dentro
+de Binaries\Win32. Só duas compilações específicas são reconhecidas.
+Se a instalação for diferente, o painel recusa. Não force outra versão.
+• 10.10.1 — abra a ficha de um item ou escolha Personagem. Altere um
+  campo de cada vez e clique em Aplicar. Confira no jogo. Desfazer exige
+  a mesma seleção e valores. Se houver erro, verifique alterações parciais.
+  Base soma os bônus. A proteção geral é temporária e não muda os ícones.
+  Mana e torres são opcionais. Desligue antes de mudar de sessão.
+• 10.8.0 — experimental, não testada nesta beta. Só pontos do herói
+  e das torres. O nível fica igual. Não há editor de itens ao vivo.
+Feche a Forja para encerrar as consultas. Mudanças já salvas podem ficar.
+
+04   CÓPIA EXPERIMENTAL • 10.1.x A 10.10.x OU OUTRA 10.x
+Essas opções identificam a versão informada. Todas usam o mesmo leitor
+de save v49. Não garantem que uma versão use esse formato ou que o jogo
+aceite o resultado. Não há acesso ao processo nesse modo.
+Feche o jogo. Selecione Cópia e abra seu .dun. Confira nome, nível e
+atributos antes de editar. Se houver divergência, pare. Ajuste os bônus
+do herói e das torres de UM item por exportação. Não inclui magia,
+elemento, dano direto da arma ou nível. Valores aceitos de -100 a 999.
+O original fica intacto. Veja a cópia em %LOCALAPPDATA%\ForjaDD\Exports.
+Para testar, mantenha seu original guardado fora do jogo, com tudo fechado.
+Use uma duplicata da exportação com o nome DunDefHeroes.dun no lugar do
+save local, só se souber restaurá-lo. Se o jogo rejeitar ou mudar valores
+inesperados, feche-o e restaure o original. Cuidado com a sincronização.
+
+05   DADOS E REMOÇÃO
+Aplicar e desfazer no painel gravam cópias do save em disco em
+%LOCALAPPDATA%\ForjaDD\Backups. Não representam o estado em memória.
+Elas e as exportações podem conter dados pessoais. Não as compartilhe.
+Não há limpeza automática. Guarde as úteis e exclua as demais manualmente.
+Para remover, feche a Forja, apague %LOCALAPPDATA%\Programs\ForjaDD
+e o atalho Forja DD Offline em shell:programs. Dados ficam separados.
+
+EN • Extract all. Run Forja.exe or Instalar.cmd for a Start shortcut.
+Windows x64, no Python needed. Back up DunDefHeroes.dun first. Offline only.
+Play Local, select your exact Win32 build and point to DunDefGame.exe.
+10.8.0 is untested, hero/tower stats only. Copy mode requires a closed game,
+a v49 save and exports one item's bonuses at a time. Untested. No warranty.
+Restore your original with the game closed. Keep all .dun files private.
+
+ES • Extrae todo. Abre Forja.exe o Instalar.cmd. Windows x64, sin Python.
+Haz una copia de DunDefHeroes.dun. Solo Local sin conexión. Elige la versión
+Win32 exacta y DunDefGame.exe. 10.8.0 sin probar, solo héroe y torres.
+Copia v49 experimental con juego cerrado, un objeto por copia. Sin garantía.
+Restaura el original con el juego cerrado. No compartas archivos .dun.
+
+FR • Extrayez tout. Lancez Forja.exe ou Instalar.cmd. Windows x64, sans Python.
+Sauvegardez DunDefHeroes.dun. Jeu local hors ligne uniquement. Choisissez
+la version Win32 exacte et DunDefGame.exe. 10.8.0 non testée, héros et tours.
+Copie v49 expérimentale, jeu fermé, un objet par copie. Sans garantie.
+Restaurez l’original jeu fermé. Ne partagez pas les fichiers .dun.
